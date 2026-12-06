@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+runs/
+predictions.csv
+.DS_Store
+.venv/
+data/methods_text.jsonl
+data/procedure_text.json
+
+# large files, archived on Zenodo (README, Installation)
+checkpoints/
+checkpoint/
+cache/

@@ -1,0 +1,2 @@
+paper_id,paper_lambda_nm,lab_lambda_nm,growth_HAuCl4_vol_mL,growth_HAuCl4_conc_M,growth_AgNO3_vol_mL,growth_AgNO3_conc_M,growth_CTAB_vol_mL,growth_CTAB_conc_M,growth_AA_vol_mL,growth_AA_conc_M,growth_HCl_vol_mL,growth_HCl_conc_M,growth_Seed_vol_mL,seed_HAuCl4_vol_mL,seed_HAuCl4_conc_M,seed_CTAB_vol_mL,seed_CTAB_conc_M,seed_NaBH4_vol_mL,seed_NaBH4_conc_M,growth_temp_C,seed_temp_C,growth_conc_group_size,reported_values
+10.1021/acsnano.6b02208,822.0,736.57,0.208,0.01,0.09,0.01,10.0,0.1,0.8,0.1,0.0,0.0,0.24,0.094,0.01,8.5,0.1,0.6,0.01,26.0,26.0,54.0,

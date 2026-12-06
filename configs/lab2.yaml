@@ -1,0 +1,95 @@
+name: lab2
+
+data:
+  experiments: data/lab2
+  id_column: paper_id
+  paper_lambda_column: paper_lambda_nm
+  target_column: lab_lambda_nm
+  min_lab_lambda_nm: 535
+  condition_columns:
+    - growth_HAuCl4_vol_mL
+    - growth_HAuCl4_conc_M
+    - growth_AgNO3_vol_mL
+    - growth_AgNO3_conc_M
+    - growth_CTAB_vol_mL
+    - growth_CTAB_conc_M
+    - growth_AA_vol_mL
+    - growth_AA_conc_M
+    - growth_HCl_vol_mL
+    - growth_HCl_conc_M
+    - growth_Seed_vol_mL
+    - seed_HAuCl4_vol_mL
+    - seed_HAuCl4_conc_M
+    - seed_CTAB_vol_mL
+    - seed_CTAB_conc_M
+    - seed_NaBH4_vol_mL
+    - seed_NaBH4_conc_M
+    - growth_temp_C
+    - seed_temp_C
+    - growth_conc_group_size
+  methods_text: data/methods_text.jsonl
+  protocol_text_file: data/procedure_text.json
+  protocol_lab: lab2
+  text_embedding_cache: cache/text_emb_lab2.pt
+
+split:
+  file: splits/lab2_seed147.json
+  seed: 147
+  test_size: 0.2
+  n_folds: 5
+
+text_encoder:
+  name: m3rg-iitd/matscibert
+  max_tokens: 256
+  protocol_max_tokens: 512
+  hidden_size: 768
+
+model:
+  n_head: 4
+  dropout: 0.1
+  attention_dropout: 0.2
+
+flow:
+  ode_steps: 50
+
+loss:
+  huber_beta: 1.0
+  high_lambda_threshold_nm: 700.0
+  high_lambda_weight: 0.35
+  moderate_shift_weight: 0.2
+  protocol_text_weight: 0.2
+  protocol_length_weight: 0.2
+  protocol_length_norm: 128.0
+
+training:
+  batch_size: 16
+  grad_clip: 5.0
+
+members:
+  - name: ensemble
+    architecture: ensemble
+    start: paper_lambda
+    condition_corrections: true
+    d_model: 96
+    d_hidden: 192
+    lr: 1.0e-3
+    weight_decay: 1.0e-3
+    epochs: 50
+  - name: ensemble_kernel_start
+    architecture: ensemble
+    start: kernel
+    condition_corrections: true
+    d_model: 96
+    d_hidden: 192
+    lr: 1.0e-3
+    weight_decay: 1.0e-3
+    epochs: 2
+
+ensemble:
+  seed_base: 31
+  n_final_models: 12
+  n_cv_models: 3
+
+output:
+  checkpoints: checkpoints/lab2
+  results: results/lab2

@@ -1,2 +1,7 @@
-torch>=2.0
-transformers>=4.40
+# Python 3.10. Versions are those of the environment that produced the shipped checkpoints and tables.
+torch==2.7.1
+numpy==2.2.6
+pandas==2.3.2
+scikit-learn==1.7.2
+PyYAML==6.0.3
+transformers==5.3.0
