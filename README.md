@@ -208,7 +208,7 @@ of `predict.py`. To regenerate the embeddings, place this text in `data/procedur
 **Corrected conditions.** In 6 papers, 12 cells of the collected table were off by a factor of 1000 against the
 Methods text (mL entered as µL, or the reverse). The condition columns of the experiment files and of
 `full_table.csv` hold the corrected values, and `reported_values` keeps the value as first collected. Members with
-`condition_corrections: true` use the corrected values; the Hardware 1 `base` member (`condition_corrections: false`)
+`condition_corrections: true` use the corrected values; Hardware 1 member 2 (`condition_corrections: false`)
 was trained on the values as first collected and reads them from `reported_values`.
 
 ## Evaluation protocol
@@ -232,7 +232,7 @@ was trained on the values as first collected and reads them from `reported_value
 
 The YAML files hold the settings of every experiment. In summary:
 
-| | Hardware 1 `ensemble` | Hardware 1 `base` | Hardware 2 `ensemble` | Hardware 2 `ensemble_kernel_start` |
+| | Hardware 1, member 1 | Hardware 1, member 2 | Hardware 2, member 1 | Hardware 2, member 2 |
 |---|---|---|---|---|
 | Width (`d_model` / `d_hidden`) | 256 / 512 | 256 / 512 | 96 / 192 | 96 / 192 |
 | Learning rate / weight decay | 3e-4 / 1e-4 | 3e-4 / 1e-4 | 1e-3 / 1e-3 | 1e-3 / 1e-3 |
