@@ -11,3 +11,6 @@ data/procedure_text.json
 checkpoints/
 checkpoint/
 cache/
+
+# secrets
+zenodo_token.txt
