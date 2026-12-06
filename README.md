@@ -185,7 +185,7 @@ The 14 records of `full_table.csv` with a missing condition are not in the folde
 | `paper_id` | DOI of the paper |
 | `paper_lambda_nm` | Longitudinal λmax reported in the paper (y<sub>0</sub>) |
 | `lab_lambda_nm` | Longitudinal λmax measured on the hardware when the recipe was re-executed (y<sub>1</sub>, the target) |
-| condition columns | Corrected values (see below). Volumes (mL) and concentrations (M) of HAuCl4, AgNO3, CTAB, ascorbic acid and HCl in the growth solution, seed volume (mL), volumes and concentrations of HAuCl4, CTAB and NaBH4 in the seed solution, growth and seed temperature (°C) (Supplementary Table S4), and `growth_conc_group_size` |
+| condition columns | 19 synthesis conditions, corrected values (see below). Volumes (mL) and concentrations (M) of HAuCl4, AgNO3, CTAB, ascorbic acid and HCl in the growth solution, seed volume (mL), volumes and concentrations of HAuCl4, CTAB and NaBH4 in the seed solution, growth and seed temperature (°C) (Supplementary Table S4) |
 | `reported_values` | Cells whose value in the paper table differs from the corrected value, as `column=value;column=value` (empty for most recipes) |
 
 **Paper texts.** The Methods section of each paper was not extracted automatically with NLP: the authors downloaded
