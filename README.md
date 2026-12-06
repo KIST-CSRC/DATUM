@@ -58,8 +58,10 @@ GPU and `DEVICE = "cpu"` to run on the CPU. Every script also runs without a GPU
 ### Checkpoints and text embeddings
 
 `checkpoints/` (trained models, 702 MB) and `cache/` (text embeddings, 280 MB) are too large for the git
-repository and are archived on Zenodo: https://doi.org/10.5281/zenodo.23235078. Download `checkpoints.zip` and
-`cache.zip` from there and unpack both in the repository root:
+repository and are archived on Zenodo. Download `checkpoints.zip` from https://doi.org/10.5281/zenodo.24889618 and
+`cache.zip` from https://doi.org/10.5281/zenodo.24889857, and unpack both in the repository root. The embeddings are
+under restricted access because the source texts are under the copyright of their publishers; access can be requested
+on the record page.
 
 ```bash
 unzip checkpoints.zip    # creates checkpoints/lab1 and checkpoints/lab2
