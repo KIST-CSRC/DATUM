@@ -95,10 +95,10 @@ tables and the CSV files also list the same metrics on the wavelength (nm).
 
 Held-out test set (not used for training or for model selection):
 
-| Hardware | Split seed | n | R² | RMSE (eV) | MAE (eV) |
-|---|---|---|---|---|---|
-| Hardware 1 (`lab1`) | 649 | 43 | 0.950 | 0.057 | 0.042 |
-| Hardware 2 (`lab2`) | 147 | 38 | 0.943 | 0.053 | 0.036 |
+| Hardware | Split seed | R² | RMSE (eV) | MAE (eV) |
+|---|---|---|---|---|
+| Hardware 1 (`lab1`) | 649 | 0.950 | 0.057 | 0.042 |
+| Hardware 2 (`lab2`) | 147 | 0.943 | 0.053 | 0.036 |
 
 ### 2. Predict new recipes
 
